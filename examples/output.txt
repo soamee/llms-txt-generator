@@ -1,0 +1,38 @@
+# Soamee
+
+> Soamee is a digital product studio specializing in web development, mobile apps, and AI-powered solutions for startups and enterprises.
+
+## Services & Solutions
+
+- [Web Development](https://soamee.com/services/web-development): We build fast, scalable, and SEO-optimized websites using modern technologies like Next.js, Astro, and headless CMS platforms.
+- [Mobile App Development](https://soamee.com/services/mobile-apps): Native and cross-platform mobile applications built with React Native and Flutter.
+- [AI & Machine Learning](https://soamee.com/services/ai-solutions): Custom AI integrations, chatbots, and machine learning solutions to automate and enhance your business.
+- [UX/UI Design](https://soamee.com/services/design): User-centered design that converts. From wireframes to polished interfaces.
+
+## About
+
+- [About Soamee](https://soamee.com/about): Learn about our team, mission, and values. We are a remote-first studio based in Spain with a global reach.
+
+## Case Studies & Portfolio
+
+- [Case Studies](https://soamee.com/cases): See how we have helped startups and enterprises build successful digital products.
+- [Brytspace](https://soamee.com/cases/brytspace): How we built a social platform for creators from zero to 50K users.
+- [Opapeleo](https://soamee.com/cases/opapeleo): Digitizing bureaucracy — a document automation platform for Spanish businesses.
+
+## Blog & Articles
+
+- [Blog](https://soamee.com/blog): Insights on web development, AI, and digital product strategy.
+- [Why Your Startup Needs an LLMs.txt File](https://soamee.com/blog/llms-txt-guide): A practical guide to making your website AI-discoverable.
+- [Next.js vs Astro: Which Framework to Choose in 2026](https://soamee.com/blog/nextjs-vs-astro): A detailed comparison for modern web projects.
+
+## Contact
+
+- Email: info@soamee.com
+- Phone: +34 612 345 678
+- Address: Barcelona, Spain
+
+## Social
+
+- [Linkedin](https://linkedin.com/company/soamee)
+- [Github](https://github.com/soamee)
+- [Twitter](https://twitter.com/soamee)

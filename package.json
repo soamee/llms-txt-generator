@@ -1,0 +1,33 @@
+{
+  "name": "llms-txt-generator",
+  "version": "1.0.0",
+  "description": "Generate llms.txt files for AI discoverability. Crawl your website and create structured content for LLMs.",
+  "main": "src/index.js",
+  "bin": {
+    "llms-txt": "bin/llms-txt.js"
+  },
+  "scripts": {
+    "start": "node bin/llms-txt.js"
+  },
+  "keywords": [
+    "llms",
+    "ai",
+    "seo",
+    "crawler",
+    "llms-txt",
+    "chatgpt",
+    "claude",
+    "perplexity"
+  ],
+  "author": "Soamee <info@soamee.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/soamee/llms-txt-generator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soamee/llms-txt-generator"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
